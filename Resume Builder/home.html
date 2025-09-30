@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Resume Builder</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+
+    <!-- css -->
+    <link rel="stylesheet" href="home.css">
+
+    <!-- html2pdf CDN link -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js"
+      integrity="sha512-MpDFIChbcXl2QgipQrt1VcPHMldRILetapBl5MPCA9Y8r7qvlwx1/Mc9hNTzY+kS5kX6PdoDq41ws1HiVNLdZA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Font Awesome cdn -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </head>
+  <body>
+
+    <!-- Resume Input Form -->
+  <div class="container">
+    <form id="resumeForm">
+      <!-- 🔹 Personal Info -->
+    <h2>Personal Info</h2>
+    <input type="text" id="name" placeholder="Full Name" required>
+    
+    <input type="text" id="jobTitle" placeholder="Job Title / Career Objective (e.g., Frontend Developer)">
+    
+    <label for="photo">Upload Profile Photo:</label>
+    <input name="photo" type="file" id="photo" accept="image/*">
+    
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="phone" placeholder="Phone" required>
+    <textarea id="address" placeholder="Your Full Address"></textarea>
+    
+    <!-- 🔹 Online Profiles -->
+    <h2>Online Profiles</h2>
+    <input type="url" id="linkedin" placeholder="LinkedIn Profile URL">
+    <input type="url" id="github" placeholder="GitHub / Portfolio URL">
+    
+    <!-- 🔹 Education -->
+    <h2>Education</h2>
+    <textarea id="education" placeholder="Your Education Details"></textarea>
+    
+    <!-- 🔹 Experience -->
+    <h2>Experience</h2>
+    <textarea id="experience" placeholder="Your Work Experience"></textarea>
+    
+    <!-- 🔹 Skills -->
+    <h2>Skills</h2>
+    <textarea id="skills" placeholder="Your Skills (comma separated)"></textarea>
+    
+    <!-- 🔹 Projects -->
+    <h2>Projects</h2>
+    <textarea id="projects" placeholder="Describe your notable projects"></textarea>
+    
+    <!-- 🔹 Certifications -->
+    <h2>Certifications</h2>
+    <textarea id="certifications" placeholder="List your certifications here"></textarea>
+    
+    <!-- 🔹 Languages -->
+    <h2>Languages</h2>
+    <textarea id="languages" placeholder="e.g., English, Tamil, Hindi"></textarea>
+    
+    <!-- 🔹 Hobbies -->
+    <h2>Hobbies</h2>
+    <textarea id="hobbies" placeholder="Your hobbies or interests"></textarea>
+    
+    <!-- 🔹 Date of Birth -->
+    <h2>Date of Birth</h2>
+    <input type="date" id="dob">
+    
+      <button type="submit">Generate Resume</button>
+    </form>
+  </div>
+
+    <!-- Resume Preview -->
+  <div class="resume" id="resumeOutput">
+  </div>
+
+    <!-- Download PDF -->
+     <div class="dwnd-btn">
+    <button id="download-pdf" style="display:none;"> <i class="fa-solid fa-download"></i> Download PDF</button>
+     </div>
+ 
+
+
+  <script src="home.js"></script>
+  </body>
+</html>

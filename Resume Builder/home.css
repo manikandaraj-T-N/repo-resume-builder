@@ -1,0 +1,154 @@
+/* #content{
+    background-color: white;
+} */
+
+
+/* Style only the form container */
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Headings inside form */
+.container h2 {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Inputs and textareas */
+.container input,
+.container textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.container input:focus,
+.container textarea:focus {
+  border-color: #007BFF;
+}
+
+/* Submit button */
+.container button {
+  width: 100%;
+  padding: 12px;
+  background: #007BFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.container button:hover {
+  background: #0056b3;
+}
+
+
+#resumeOutput {
+  background: white;
+  padding: 20px;
+  width: 100%;
+  min-height: 100vh; /* ensures full page height */
+  box-sizing: border-box;
+}
+
+/* download btn styles */
+#download-pdf {
+  /* display: none; */                          /* Keep hidden until resume is generated */
+  background: linear-gradient(135deg, #6C63FF, #5A55DA);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;                           /* Rounded pill-style button */
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.4);
+  transition: all 0.3s ease;
+  margin-top: 20px;
+
+  /* Ripple effect setup */
+  position: relative;
+  overflow: hidden;
+
+  /* Pulse animation to attract attention */
+  animation: pulse 2s infinite;
+}
+
+/* Hover effects: Glow + slight lift */
+#download-pdf:hover {
+  background: linear-gradient(135deg, #5A55DA, #4E48C8);
+  box-shadow: 0 0 15px rgba(108, 99, 255, 0.6),
+              0 0 30px rgba(108, 99, 255, 0.4);
+  transform: translateY(-3px) scale(1.03);
+}
+
+/* Pressed button effect */
+#download-pdf:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(108, 99, 255, 0.5);
+}
+
+/* Ripple effect animation */
+#download-pdf::after {
+  content: "";
+  position: absolute;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  width: 5px;
+  height: 5px;
+  opacity: 0;
+  transform: scale(1);
+  transition: transform 0.5s, opacity 1s;
+}
+
+#download-pdf:active::after {
+  transform: scale(20);
+  opacity: 0;
+  transition: 0s;
+}
+
+/* Pulse animation keyframes */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(108, 99, 255, 0.5);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px 10px rgba(108, 99, 255, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(108, 99, 255, 0);
+  }
+}
+
+
+.dwnd-btn {
+
+  margin-top: 20px;   /* Space above the button */
+  display: flex;
+  justify-content: center; /* Center the button horizontally */
+}
+
+/* ============================resume left-heading============= */
+.left-heading{
+  font-weight: bold;
+}

@@ -1,0 +1,70 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Form Container */
+.container {
+  background: #fff;
+  padding: 40px;
+  margin: auto;
+  width: 30%;
+  border-radius: 10px;
+}
+
+form input,
+form textarea,
+form button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Resume Preview Box */
+.resume {
+  background: #fff;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+/* Resume Output */
+#resumeOutput {
+  background: #fff;
+  /* color: #000; */
+  padding: 20px;
+  border-radius: 10px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* PDF / Print Friendly */
+@media print {
+  #resumeOutput {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    box-sizing: border-box;
+    page-break-inside: avoid;
+  }
+
+  #resumeOutput * {
+    page-break-inside: avoid;
+  }
+
+  #resumeOutput h2,
+  #resumeOutput h3 {
+    page-break-after: avoid;
+  }
+}
